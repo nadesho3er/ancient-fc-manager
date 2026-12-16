@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Ancient FC Manager</string>
+    <string name="title_activity_main">Ancient FC Manager</string>
+    <string name="package_name">com.ancientfcmanager.game</string>
+    <string name="custom_url_scheme">com.ancientfcmanager.game</string>
+    <!-- Your AdMob App ID (admob.google.com > Apps > App settings) -->
+    <string name="admob_app_id">ca-app-pub-8590262127639342~5799699460</string>
+</resources>
